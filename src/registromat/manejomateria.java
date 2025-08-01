@@ -20,7 +20,7 @@ public static void main(String[] args) {
                     "1. Agregar Materia\n" +
                     "2. Mostrar el catálogo de materias\n" +
                     "3. Limpiar\n"+
-                    "4. Buscar\n"+
+                    "4. Buscar materia\n"+
                     "5. Salir";
             String opcion = JOptionPane.showInputDialog(menu);
 
